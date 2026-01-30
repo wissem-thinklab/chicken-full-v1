@@ -1,0 +1,42 @@
+{
+  "name": "chicken-jock-dev",
+  "version": "1.0.0",
+  "description": "🐔 Chicken Jock Game Management System - Development Environment",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js",
+    "server": "node start.js --server-only",
+    "frontend": "node start.js --frontend-only",
+    "admin": "node start.js --admin-only",
+    "install-all": "npm install && cd server && npm install && cd ../front && npm install && cd ../admin && npm install",
+    "clean": "rm -rf node_modules server/node_modules front/node_modules admin/node_modules",
+    "help": "node start.js --help"
+  },
+  "keywords": [
+    "chicken",
+    "jock",
+    "game",
+    "management",
+    "admin",
+    "development"
+  ],
+  "author": "Chicken Jock Team",
+  "license": "MIT",
+  "devDependencies": {
+    "chalk": "^4.1.2",
+    "figlet": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/chicken-jock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/chicken-jock/issues"
+  },
+  "homepage": "https://github.com/your-username/chicken-jock#readme"
+}
